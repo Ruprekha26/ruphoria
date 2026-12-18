@@ -47,7 +47,6 @@ It's an ongoing creative experiment, shaped by new ideas, exploration, and the j
 - **CSS3**
 - **JavaScript (ES Modules)**
 - **Vite** – Development server and build tool
-- **Google Antigravity** – Development environment
 - **Git & GitHub** – Version control
 
 ## 🌱 An Ongoing Experiment
