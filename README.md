@@ -10,6 +10,20 @@ Built as a space for creative expression and exploration, it brings together dif
 
 Ruphoria unfolds across three distinct spaces, each exploring a different side of expression.
 
+## 🖼️ A Glimpse of Ruphoria
+
+### The Homepage
+![Ruphoria Homepage](public/screenshot/intro.png)
+
+### The Moon
+![The Moon](public/screenshot/homepage.png)
+
+### The Forgotten Garden
+![The Forgotten Garden](public/screenshot/forgottengarden.png)
+
+### The Other Side
+![The Other Side](public/screenshot/otherside.png)
+
 ### 🌙 The Moon
 A quiet space for thoughts, emotions, and words that belong to the softer moments.
 
